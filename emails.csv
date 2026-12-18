@@ -1,0 +1,21 @@
+message,label
+"Congratulations! You won a free prize. Click now",spam
+"Claim your cash reward today",spam
+"You have won a free mobile phone",spam
+"Urgent! Claim your lottery money",spam
+"Get a free gift card by clicking this link",spam
+"Limited offer! Buy now and save money",spam
+"You are selected for a special reward",spam
+"Earn money quickly from home",spam
+"Your account has won a bonus prize",spam
+"Click here to claim your free vacation",spam
+"Hi, are we meeting for lunch today?",ham
+"Please send me the class notes",ham
+"The assignment is due tomorrow",ham
+"Can you call me when you are free?",ham
+"Your meeting is scheduled for 10 AM",ham
+"Please find the attached project report",ham
+"I will reach college in ten minutes",ham
+"Thank you for helping me with the work",ham
+"The class starts at nine tomorrow",ham
+"Let's discuss the project after class",ham
