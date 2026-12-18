@@ -1,36 +1,30 @@
 # Spam Email Classifier
 
-A beginner-friendly Python machine learning project that predicts whether a message is **Spam** or **Not Spam**.
+A beginner-friendly Python machine learning project that checks whether a message is spam or not spam.
 
-## Technologies Used
-- Python
-- Pandas-free CSV handling with the built-in `csv` module
-- Scikit-learn
-- CountVectorizer
-- Multinomial Naive Bayes
+## Features
+- Reads sample email messages from a CSV file.
+- Converts text into numerical features using CountVectorizer.
+- Uses the Naive Bayes algorithm to classify messages.
+- Allows the user to enter a message and see the prediction.
 
-## Project Files
-- `spam_classifier.py` - trains the model and predicts whether a new message is spam.
-- `emails.csv` - small sample dataset containing spam and normal messages.
-- `requirements.txt` - required Python library.
+## Requirements
+- Python 3
+- scikit-learn
 
-## How to Run
-
-1. Install Python.
-2. Open a terminal in this project folder.
-3. Install the required library:
-
-```bash
+## Installation
+Run this command in the project folder:
 pip install -r requirements.txt
-```
 
-4. Run the program:
-
-```bash
+## Run the project
 python spam_classifier.py
-```
 
-5. Type an email or message when prompted. The program displays whether it is Spam or Not Spam.
+Enter an email or message when prompted.
+
+## Project files
+- spam_classifier.py: Main Python program.
+- emails.csv: Sample dataset containing spam and normal messages.
+- requirements.txt: Required Python library.
 
 ## Note
-This project uses a small sample dataset for learning purposes. It is a basic demonstration and should not be used as a production email security filter.
+This project is for learning purposes. It uses a small sample dataset and is not suitable for real-world email filtering.
