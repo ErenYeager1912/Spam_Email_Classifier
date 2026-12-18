@@ -14,7 +14,7 @@ A beginner-friendly Python machine learning project that checks whether a messag
 
 ## Installation
 Run this command in the project folder:
-pip install -r requirements.txt
+pip install scikit-learn
 
 ## Run the project
 python spam_classifier.py
